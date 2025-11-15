@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheGeoCoders – Geospatial Technology Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <i data-lucide="map-pin"></i>
+            <span>TheGeoCoders</span>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle">
+            <i data-lucide="menu"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero-section">
+    <div class="hero-content">
+        <h1>Turning Data Into Decisions</h1>
+        <p>We transform geospatial datasets into clarity, insight, and measurable impact.</p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="btn-primary">Explore Services</a>
+            <a href="#contact" class="btn-outline">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2 class="section-title">About Us</h2>
+    <p class="section-subtitle">TheGeoCoders is a geospatial-first consulting studio for analytics, maps, and digital solutions.</p>
+
+    <div class="card-grid">
+        <div class="info-card">
+            <i data-lucide="globe"></i>
+            <h3>Geospatial Specialists</h3>
+            <p>We analyze, process, and visualize geographic data with scientific accuracy.</p>
+        </div>
+
+        <div class="info-card">
+            <i data-lucide="shield-check"></i>
+            <h3>Secure Systems</h3>
+            <p>Security-first mindset with audits and secure architecture in every project.</p>
+        </div>
+
+        <div class="info-card">
+            <i data-lucide="line-chart"></i>
+            <h3>Impact-Driven Results</h3>
+            <p>Solutions built to deliver measurable outcomes, not just visuals.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section gray">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="card-grid" id="servicesList"></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="card-grid" id="projectsList"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section gray">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact-box">
+        <div class="form-field">
+            <label>Name</label>
+            <input type="text" id="name">
+        </div>
+
+        <div class="form-field">
+            <label>Email</label>
+            <input type="email" id="email">
+        </div>
+
+        <div class="form-field">
+            <label>Message</label>
+            <textarea id="message" rows="4"></textarea>
+        </div>
+
+        <button class="btn-primary" id="sendMessage">Send</button>
+
+        <div id="successBox" class="success-box hidden">
+            <i data-lucide="check"></i>
+            Message sent! We will contact you soon.
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2025 TheGeoCoders – All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    lucide.createIcons();
+</script>
+</body>
+</html>
